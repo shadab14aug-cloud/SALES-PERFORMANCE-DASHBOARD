@@ -79,4 +79,4 @@ SUM(Fact_Export_Shipments[Gross_Export_Revenue_USD])
 1. Download the `.pbix` file from this repository.
 2. Open it in **Power BI Desktop**.
 3. Use the top-right **Destination Country** and **Year** dropdown slicers to explore country- and year-specific metrics.
-4.
+
