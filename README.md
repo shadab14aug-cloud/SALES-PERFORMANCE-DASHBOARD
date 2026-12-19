@@ -7,7 +7,7 @@
 ## 📸 Dashboard Preview
 
 <img width="1142" height="641" alt="MY FAVOURITE DASHBOARD  19 DEC 2026" src="https://github.com/user-attachments/assets/a83001f4-377a-4117-a246-edad4bf0cab9" />
-<img width="981" height="628" alt="MY FAVOURITE DASHBOARD  19 DEC 2026 png  RELATIONSHIP" src="https://github.com/user-attachments/assets/79ac2b03-004a-47a5-af31-3ce47b912177" />
+
 
 
 
@@ -36,11 +36,8 @@ The report uses a clean **Star Schema** with single-direction `One-to-Many (1 : 
 
 ### 🔗 Star Schema Relationship View
 
-![Star Schema Data Model Relationship](data-model.png)
+<img width="981" height="628" alt="MY FAVOURITE DASHBOARD  19 DEC 2026 png  RELATIONSHIP" src="https://github.com/user-attachments/assets/e5898492-fd89-4652-a749-863441fa6f82" />
 
-*(Replace `data-model.png` with the exact filename of your uploaded Model View relationship screenshot.)*
-
----
 
 ## 🧮 Key DAX Measure
 
